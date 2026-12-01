@@ -302,7 +302,6 @@ acads.net
 acceptable.a-ads.com
 accidentadvicehelpline.co.uk
 accounts.doubleclick.net
-accruewell.pro
 acd.op.hicloud.com
 acd.op.hihonorcloud.com
 acdn.adnxs-simple.com
@@ -4158,6 +4157,7 @@ analytics.cocolog-nifty.com
 analytics.concorsicartoonito.it
 analytics.console.aws.a2z.com
 analytics.corusent.com
+analytics.csasecurityapp.com
 analytics.data.lloydsbankinggroup.com
 analytics.digi8.vn
 analytics.digital-metric.com
@@ -5516,6 +5516,7 @@ breakingless.pro
 bricks.e.qq.com
 bridgeoos.com
 bright-yieldenance.pro
+brightcapitgate-pro.pages.dev
 brightkeepsomery.pro
 brightpathora.pro
 britwealth.pro
@@ -5643,11 +5644,10 @@ caing.adsame.com
 caixin.adsame.com
 caixinimg.adsame.com
 cal.meizu.com
+calabvent-pro.pages.dev
 call-ad-network-api.marchex.com
 campaign.ad-brix.com
 campaign.adobe.com
-candor-dividholden.pro
-candordividholden-uk.pro
 canvas.gdt.qq.com
 capcityadvcom.112.2o7.net
 capcityadvcom.122.2o7.net
@@ -6021,7 +6021,6 @@ click.zipcodez.com
 click1forhz.adsmogo.com
 click2forhz.adsmogo.com
 click3forhz.adsmogo.com
-click4.pro
 clickc.admaster.com.cn
 clickjs.cnzz.com
 clickwallads.s3.amazonaws.com
@@ -6114,7 +6113,6 @@ config.sdk.scopely.io
 config.unityads.unity3d.com
 config.unityads.unitychina.cn
 configv2.unityads.unity3d.com
-confirmation-advanced-reserv538926.com
 congnb.analytics.saas-vn.network
 connect.247media.ads.link4ads.com
 connect.play.aiseet.atianqi.com
@@ -6342,7 +6340,6 @@ delivery04.ad4game.com
 delivery05.ad4game.com
 delivery06.ad4game.com
 deltacoregpt.pro
-deltanzio-pro-760.com
 demo.adsame.com
 demo.adsparc.net
 demo.stickyadstv.com
@@ -6789,7 +6786,6 @@ finance.cityads.com
 finetorexsystem.pro
 finterra-tech.pro
 finterrabe.pro
-finzy7-ad49.sbs
 finzy9-ad37.sbs
 fioronexo.pro
 fireads.online
@@ -7128,7 +7124,6 @@ hitclub.pro
 hj67fadszx.appspot.com
 hk.adserver.yahoo.com
 hk.napi.ucweb.com
-hl1n.pro
 hlnreport365.pro
 hlrcv.stage.adobe.com
 hm.baidu.com
@@ -8451,7 +8446,6 @@ ow-gateway.supersonicads.com
 owads.audioadx.com
 owl.proadscdn.com
 ox-d.hypeads.org
-oxvurilzsoftware-pro.pages.dev
 ozarixtrade5pro.com
 p.ad.gt
 p.admaster.com.cn
@@ -10437,13 +10431,13 @@ test2019.adview.cn
 testad.hot-mob.com
 tex.ero-advertising.com
 text-link-ads.com
-textads.biz
 textads.madisonavenue.com
 textads.sexmoney.com
 textlink.simba.taobao.com
 tf.360.cn
 tgw-masdk.3g.qq.com
 tgw-sasdk.3g.qq.com
+thalvoxboost-click.pages.dev
 theadsparks.com
 theadvertiser.us.intellitxt.com
 thind.unityads.unity3d.com
@@ -10676,6 +10670,7 @@ trk.obix.pro
 trk.superads.cn
 trkprod.upst86.com
 trourted.pro
+truly1-ad63.cfd
 trusteangpt-ch.pro
 ts.amazon-adsystem.com
 tsdflsdk.cypcb.net
@@ -10729,6 +10724,7 @@ u1.extreme-dm.com
 ua-myfitnesspal.adsbynimbus.com
 ua.supersonicads.com
 uac.advertising.com
+uads.cc
 uapi-ads.vivo.com.cn
 uapi.ads.heytapmobi.com
 uapi.ads.oppomobile.com
@@ -11577,7 +11573,6 @@ www.a.ero-advertising.com
 www.a2uu36g43l.download
 www.aata.ero-advertising.com
 www.accidentadvicehelpline.co.uk
-www.accruewell.pro
 www.acspaces.ero-advertising.com
 www.acunai-tr.pro
 www.ad-center.com
@@ -11831,6 +11826,7 @@ www.borsa-ai.pro
 www.brainedcorednod.pro
 www.breakingless.pro
 www.bright-yieldenance.pro
+www.brightcapitgate-pro.pages.dev
 www.brightkeepsomery.pro
 www.brightpathora.pro
 www.brightstardv.pro
@@ -11845,8 +11841,7 @@ www.buycheapadvertising.com
 www.buylike.pro
 www.bybymey.pro
 www.cadvision.com
-www.candor-dividholden.pro
-www.candordividholden-uk.pro
+www.calabvent-pro.pages.dev
 www.cash4downloads.com
 www.cata.ero-advertising.com
 www.cbcless.pro
@@ -11881,7 +11876,6 @@ www.click.axiatraders.com
 www.cnzz.com
 www.codeads.com
 www.coin-ad.com
-www.confirmation-advanced-reserv538926.com
 www.contextuads.com
 www.cool-downloads.com
 www.cool-downloads.net
@@ -11919,7 +11913,6 @@ www.dcfeed.datedeskads.com
 www.dctrk.datedeskads.com
 www.deft-thriftovane.pro
 www.deltacoregpt.pro
-www.deltanzio-pro-760.com
 www.deta.ero-advertising.com
 www.devout-check-pass.base44.app
 www.dewcoreaj.pro
@@ -12004,7 +11997,6 @@ www.fidovenza.pro
 www.finetorexsystem.pro
 www.finterra-tech.pro
 www.finterrabe.pro
-www.finzy7-ad49.sbs
 www.finzy9-ad37.sbs
 www.fioronexo.pro
 www.fireads.online
@@ -12079,7 +12071,6 @@ www.heladsbno.com
 www.helmvoradvisors.store
 www.hightrafficads.com
 www.hit-counter-download.com
-www.hl1n.pro
 www.hlnreport365.pro
 www.hodnotmarrecenze.pro
 www.homecoveika.pro
@@ -12270,7 +12261,6 @@ www.orussetlafyp.pro
 www.osharesinvest-ca.pro
 www.osharesinvest.pro
 www.ouroxiatrade.pro
-www.oxvurilzsoftware-pro.pages.dev
 www.ozarixtrade5pro.com
 www.pagepeel.ero-advertising.com
 www.pahygui.pro
@@ -12480,6 +12470,7 @@ www.tesoraurea-it.pro
 www.tex.ero-advertising.com
 www.text-link-ads.com
 www.textlinkads.com
+www.thalvoxboost-click.pages.dev
 www.thriftidom-uk.pro
 www.thriftivery.pro
 www.thumb.ero-advertising.com
@@ -12509,6 +12500,7 @@ www.tripadvisor-rentals-id738.com
 www.tripadvisor.approved-4797-vacations.online
 www.trourted.pro
 www.trueshelterju.pro
+www.truly1-ad63.cfd
 www.trusteangpt-ch.pro
 www.ttnet.yandex.com.tr
 www.turbonpregon.pro
@@ -12616,6 +12608,7 @@ www.zentrix-app.pro
 www.zhadstufa.shop
 www.zisdkb.naim-sounds.com
 www.zisdkb.stapleclassics.com
+www.zondagpt-click.pages.dev
 www.zoposai.pro
 www.zuhatyylyfy.pro
 www.zww.ero-advertising.com
@@ -12840,6 +12833,7 @@ zion.api.cnn.io
 zisdkb.naim-sounds.com
 zisdkb.stapleclassics.com
 zlsdk.1rtb.net
+zondagpt-click.pages.dev
 zoposai.pro
 zs1.cnzz.com
 zs10.cnzz.com
