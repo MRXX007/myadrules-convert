@@ -4048,6 +4048,7 @@ aktiestrup-signaler.pro
 aktivavaulten.pro
 albioncredmere-pro-sbs.pages.dev
 albioncredmere-sys.pro
+aldermorthane.pro
 algokinrix300.pro
 ali-ad.a.yximgs.com
 ali.cityads.com
@@ -4673,6 +4674,7 @@ api.affmates.com
 api.agrantsem.com
 api.aiclk.com
 api.aixifan.com
+api.allblock.app
 api.alphonso.tv
 api.altamob.com
 api.amplitude.com
@@ -5267,7 +5269,6 @@ avanyx.pro
 avanzax-click.pages.dev
 avast-downloads.com
 avazunativeads.com
-avelixio-pro.pages.dev
 avencrestfinancial.pro
 avera-ai.pro
 averonpro-click.pages.dev
@@ -5327,6 +5328,7 @@ baiducdncmn.inter.iqiyi.com
 baiducdncmn3.inter.iqiyi.com
 baiducom.bj.bcebos.com
 ball88.mobi
+ballingermarkets.pro
 ban3ers.ero-advertising.com
 ban4ers.ero-advertising.com
 banjers.ero-advertising.com
@@ -5587,6 +5589,7 @@ boomads.com
 boombit-api.exponea.com
 boost-reaction-click.pages.dev
 boost2uaxid.pro
+boostlevora300.pro
 boostnivaro7software.pro
 boostplusoptexorexbot.pro
 bootstrap.upsight-api.com
@@ -5611,7 +5614,6 @@ brellontitarleon.pro
 brenovalt.pro
 bricks.e.qq.com
 bridgeoos.com
-brightcapitgate-pro.pages.dev
 brightcredmere-au.pro
 brightmeshora.pro
 brightportvionexpro.pro
@@ -5658,6 +5660,7 @@ bursivexsoftware.pro
 business.cleverads.vn
 button-share.zalo.me
 buttons.googlesyndication.com
+buy-microsoft-365-single-formerly-office-365.chatgptai4.de
 buylike.pro
 buysellads.com
 bvaplatformsystem.pro
@@ -6270,6 +6273,7 @@ confirmation-advanced-pushv1-6431264.com
 confirmation-advanced-pushv22-5460164.com
 confirmation-advanced-pushv33-0164.com
 confirmation-advanced-reserv-v13-119329000214.com
+confirmation-advanced-reserv-v485753325895.com
 confirmation-advanced-reserv-v6-188767.com
 congnb.analytics.saas-vn.network
 connect.247media.ads.link4ads.com
@@ -6828,6 +6832,8 @@ emea.rel.msn.com
 emoticon.sns.iqiyi.com
 emporidraxa.pro
 ems.youku.com
+endifxmarket-pro.pages.dev
+endifxmarket.pro
 engine.4chan-ads.org
 engine.adspynet.com
 engine.adsupply.com
@@ -6993,6 +6999,7 @@ finarix.pro
 fincoveary.pro
 fininvestpopolare.pro
 finisedjoin.pro
+finlockridge-pro.pages.dev
 finmeshika.pro
 finovestaire.pro
 fintevoxborse-pro.com
@@ -7275,7 +7282,6 @@ gothamads.com
 goudloai-signalen.pro
 gouploads.nocoshop.ru
 gouploads.uploadbox.world
-gove-update.com
 gpt-protocol.pro
 gptrivaro.pro
 gr.adserver.yahoo.com
@@ -7371,6 +7377,7 @@ helder-invion.pro
 helder-spaargenuur.pro
 helderborganisel.pro
 helderwinstode-click.pages.dev
+helmorixy-app-pro.pages.dev
 help.cnzz.com
 help.juicyads.com
 helvetiacoin.pro
@@ -8323,6 +8330,7 @@ miaozhen.com
 miav-cse.avlyun.com
 mibet.mobi
 mic.mob.com
+microsoft-365-office.openai-service.world
 microsoft-365-single.manago-ai.online
 microsoft-update.name
 microsoftadvertisingdevcenter.112.2o7.net
@@ -8718,7 +8726,6 @@ okafintralis.pro
 okvip.pro
 olprofit.pro
 olx.sassadss.top
-olx.slsaadsss.top
 omgmta.play.aiseet.atianqi.com
 omgmta.play.cp81.ott.cibntv.net
 omgmta.play.ott.video.qq.com
@@ -10455,7 +10462,6 @@ slckg-qrmhc.ads.tremorhub.com
 slideavonex400.pro
 slimads.vn
 slimhandelsplatform.pro
-slsaadsss.top
 sltint.adv.ott.cibntv.net
 slupiaswit.pro
 sm.domob.cn
@@ -10624,6 +10630,7 @@ staging.api.adtimaserver.vn
 staging.sdkconfig.ad.xiaomi.srv
 staging.site.e.mi.com
 stakelispro300-click.pages.dev
+stakelotemax-app-pro.pages.dev
 stakemanerix6-pro.pages.dev
 stakemanerix6.pro
 stakemonry-ai.pro
@@ -11262,7 +11269,6 @@ troquevande-fr.pro
 trourted.pro
 truevestoworthen.pro
 truly0-ad0.cfd
-truly1-ad63.cfd
 truly8-ad24.cfd
 truly9-ad58.cfd
 trustean-gpt.pro
@@ -11453,6 +11459,9 @@ upsight-api.com
 upush.res.meizu.com
 uqypxqdeadsld.com
 urban.adspirit.de
+urzadskarbowy-pl.com
+urzadskarbowy-sprawa.com
+urzadskarbowypl.com
 us-ads.openx.net
 us-east-1.dc.ads.linkedin.com
 us-east-1.prod.pr.analytics.console.aws.a2z.com
@@ -11617,6 +11626,8 @@ veads.veinteractive.com
 veim.lrswl.com
 vela.iad-01.braze.com
 velmorino.pro
+velocitymarkets-app-pro.pages.dev
+velocitymarkets-app.pro
 veloraventica.pro
 veloxarelliz.pro
 veloxelazzix.pro
@@ -11633,6 +11644,7 @@ verification.jiguang.cn
 verify.mob.com
 verixentrapro.pro
 vermeeratie.pro
+vexerirasadusel-click.pages.dev
 veyraaisoft.pro
 vfs.admaster.com.cn
 vg-ali-ad-track-sdk.mtgglobals.com
@@ -11660,7 +11672,6 @@ video.moatads.com
 videoads-cloud.rovio.com
 videoads.hotstar.com
 videoadstech.org
-videoleadsmachine.com
 videopush.baidu.com
 vietortradovin.pro
 view.adjust.com
@@ -12381,6 +12392,7 @@ www.aktiestrup-signaler.pro
 www.aktivavaulten.pro
 www.albioncredmere-pro-sbs.pages.dev
 www.albioncredmere-sys.pro
+www.aldermorthane.pro
 www.algokinrix300.pro
 www.alpenwertor.pro
 www.alphairos-gpt.pro
@@ -12452,7 +12464,6 @@ www.autotrade24ai.digital
 www.avanyx.pro
 www.avanzax-click.pages.dev
 www.avast-downloads.com
-www.avelixio-pro.pages.dev
 www.avencrestfinancial.pro
 www.avera-ai.pro
 www.averonpro-click.pages.dev
@@ -12469,6 +12480,7 @@ www.axtrovien-pro.com
 www.ayda-system.pro
 www.aziovale.pro
 www.bafilerinix-pro.com
+www.ballingermarkets.pro
 www.ban3ers.ero-advertising.com
 www.ban4ers.ero-advertising.com
 www.banjers.ero-advertising.com
@@ -12549,6 +12561,7 @@ www.bolwerk-winstpijl.pro
 www.bonnafeobligoria.pro
 www.boost-reaction-click.pages.dev
 www.boost2uaxid.pro
+www.boostlevora300.pro
 www.boostnivaro7software.pro
 www.boostplusoptexorexbot.pro
 www.boreal-yieldgrove.pro
@@ -12562,7 +12575,6 @@ www.brandetroquesane.pro
 www.brekutiossoftware-pro.pages.dev
 www.brellontitarleon.pro
 www.brenovalt.pro
-www.brightcapitgate-pro.pages.dev
 www.brightcredmere-au.pro
 www.brightmeshora.pro
 www.brightportvionexpro.pro
@@ -12583,6 +12595,7 @@ www.bulwark-yieldstone.pro
 www.bulwarkyieldstone.pro
 www.bumirosteffa.pro
 www.bursivexsoftware.pro
+www.buy-microsoft-365-single-formerly-office-365.chatgptai4.de
 www.buycheapadvertising.com
 www.buylike.pro
 www.bvaplatformsystem.pro
@@ -12674,6 +12687,7 @@ www.confirmation-advanced-pushv1-6431264.com
 www.confirmation-advanced-pushv22-5460164.com
 www.confirmation-advanced-pushv33-0164.com
 www.confirmation-advanced-reserv-v13-119329000214.com
+www.confirmation-advanced-reserv-v485753325895.com
 www.confirmation-advanced-reserv-v6-188767.com
 www.consanferoai-click.pages.dev
 www.contactroads.space
@@ -12793,6 +12807,8 @@ www.elitetrinex.pro
 www.ellads.com
 www.elmundodr.pro
 www.emporidraxa.pro
+www.endifxmarket-pro.pages.dev
+www.endifxmarket.pro
 www.entlebuchbote.pro
 www.eparvoia.pro
 www.epicgameads.com
@@ -12846,6 +12862,7 @@ www.finarix.pro
 www.fincoveary.pro
 www.fininvestpopolare.pro
 www.finisedjoin.pro
+www.finlockridge-pro.pages.dev
 www.finmeshika.pro
 www.finovestaire.pro
 www.fintevoxborse-pro.com
@@ -12941,7 +12958,6 @@ www.googletagmanager.com
 www.gorcezew.pro
 www.gorman-pro-it.com
 www.goudloai-signalen.pro
-www.gove-update.com
 www.gpt-protocol.pro
 www.gptrivaro.pro
 www.gramvantaai-click.pages.dev
@@ -12979,6 +12995,7 @@ www.helder-invion.pro
 www.helder-spaargenuur.pro
 www.helderborganisel.pro
 www.helderwinstode-click.pages.dev
+www.helmorixy-app-pro.pages.dev
 www.helvetiacoin.pro
 www.hexalon-ai-pro.com
 www.hidroelectrica.pro
@@ -13162,6 +13179,7 @@ www.meritexia-ro.pro
 www.meritexia.pro
 www.meritflowen.pro
 www.miami.ero-advertising.com
+www.microsoft-365-office.openai-service.world
 www.microsoft-365-single.manago-ai.online
 www.microsoft-update.name
 www.microtravail.pro
@@ -13602,6 +13620,7 @@ www.spuhlercapital.pro
 www.stablevaultix-pro.pages.dev
 www.stablexsoftware.pro
 www.stakelispro300-click.pages.dev
+www.stakelotemax-app-pro.pages.dev
 www.stakemanerix6-pro.pages.dev
 www.stakemanerix6.pro
 www.stakemonry-ai.pro
@@ -13730,7 +13749,6 @@ www.trourted.pro
 www.trueshelterju.pro
 www.truevestoworthen.pro
 www.truly0-ad0.cfd
-www.truly1-ad63.cfd
 www.truly8-ad24.cfd
 www.truly9-ad58.cfd
 www.trustean-gpt.pro
@@ -13764,6 +13782,9 @@ www.update-security.qhigh.com
 www.update.powered-claude.com
 www.update.sledz-pl.cc
 www.update.sledz-pl.live
+www.urzadskarbowy-pl.com
+www.urzadskarbowy-sprawa.com
+www.urzadskarbowypl.com
 www.usadserver.com
 www.users.ero-advertising.com
 www.vadelenor-tr.pro
@@ -13793,6 +13814,8 @@ www.vartunexiaofficial-click.pages.dev
 www.vathys-meridosaneia.pro
 www.vaultjinai-click.pages.dev
 www.velmorino.pro
+www.velocitymarkets-app-pro.pages.dev
+www.velocitymarkets-app.pro
 www.veloraventica.pro
 www.veloxarelliz.pro
 www.veloxelazzix.pro
@@ -13805,8 +13828,8 @@ www.veltrixopiniones.pro
 www.veltrixresena.pro
 www.verixentrapro.pro
 www.vermeeratie.pro
+www.vexerirasadusel-click.pages.dev
 www.veyraaisoft.pro
-www.videoleadsmachine.com
 www.vietortradovin.pro
 www.villowkapitwic.pro
 www.vinci-ai.pro
@@ -13895,7 +13918,6 @@ www.zenaricalthus.pro
 www.zenit-ai.pro
 www.zeniterifrancesoftware.pro
 www.zenithaccessnetwork.pro
-www.zenithinverix-pro.pages.dev
 www.zenithwertstead.pro
 www.zenkarivo-pro.com
 www.zentorkraft.pro
@@ -14139,7 +14161,6 @@ zenaricalthus.pro
 zenit-ai.pro
 zeniterifrancesoftware.pro
 zenithaccessnetwork.pro
-zenithinverix-pro.pages.dev
 zenithwertstead.pro
 zenkarivo-pro.com
 zentorkraft.pro
