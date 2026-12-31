@@ -2,6 +2,7 @@
 0.r.msn.com
 0gtest.bj2cu.u3.ucweb.com
 0latfee.ero-advertising.com
+1-1ads.com
 1-free-share-buttons.com
 1.ad-locus.com
 1.jump.shinyalto.pro
@@ -1426,12 +1427,10 @@ ads-go.adroi.com.cn
 ads-i2i.jp
 ads-img-al.xhscdn.com
 ads-img.mozilla.org
-ads-impressions.com
 ads-lb.serving-sys.cn
 ads-lfi3olnec7fr.stackpathdns.com
 ads-marketing-vivofs.vivo.com.cn
 ads-mediafin.adhese.com
-ads-monitor.xyz
 ads-nrc.adhese.com
 ads-pebblemedia.adhese.com
 ads-pixiv.net
@@ -2639,7 +2638,6 @@ ads.zedo.com
 ads.zeusclicks.com
 ads.zhinengxiyifang.cn
 ads.zijieapi.com
-ads.zorvec.name
 ads.ztod.com
 ads.zunia.vn
 ads.zynga.com
@@ -3317,7 +3315,6 @@ adserver.ro
 adserver.sandbox.cxad.cxense.com
 adserver.sanomawsoy.fi
 adserver.sciflicks.com
-adserver.scr.sk
 adserver.seniorfriendfinder.com
 adserver.sextracker.com
 adserver.shadow.snapads.com
@@ -3415,6 +3412,7 @@ adserving.autotrader.com
 adserving.fyi-marketing.com
 adserving.speedshiftmedia.com
 adserving.unibet.com
+adservingfactory.com
 adservingfront.com
 adservone.com
 adservrs.com
@@ -4013,6 +4011,7 @@ agency.adsota.com
 agentchannel.api.duapp.com
 agn.aty.cp45.ott.cibntv.net
 agonisurasystem.pro
+agt.p.360.cn
 ahacsweuthuh.l.adsco.re
 ahn.jiankang123.net
 ai-gpt-traderapp.pro
@@ -4196,6 +4195,7 @@ analytics.evn.com.vn
 analytics.ewz.ch
 analytics.explus.vn
 analytics.ext.go-tellm.com
+analytics.falais.com
 analytics.ff.avast.com
 analytics.firstcitizens.com
 analytics.fishtrack.com
@@ -5247,6 +5247,7 @@ auraxcore92resena.pro
 aurea-ia.pro
 aureaai-app.pro
 aurekzeiraz.pro
+aureofinoble.pro
 aurextrade-ai.pro
 aurilio-valtrion.pro
 auriliovaltrion.pro
@@ -5458,6 +5459,7 @@ bc-ssb-iad.springserve.com
 bc.ad.daum.net
 bcdn-god.we-stats.com
 bce.bj.ad.track.66mobi.com
+bcrinvestment.pro
 bdapi-ads.realmemobile.com
 bdapi-id.ads.heytapmobi.com
 bdapi-id.ads.heytapmobile.com
@@ -5555,6 +5557,7 @@ blagajnziskin.pro
 blaskfinthra.pro
 blatfee.ero-advertising.com
 blazeblend-hub.pro
+blervost-tech-pro.pages.dev
 blisspoint.us-east-1.stinger-ad.bidr.io
 blisspoint.us-west-2.stinger-ad.bidr.io
 blog.ero-advertising.com
@@ -5609,9 +5612,11 @@ bqgimgs1.cdn.bcebos.com
 br.adserver.yahoo.com
 brand-sdk.kmsmep.com
 brandetroquesane.pro
+brasilrendagpt-pro.pages.dev
 brekutiossoftware-pro.pages.dev
 brellontitarleon.pro
 brenovalt.pro
+brevantis-system.pro
 bricks.e.qq.com
 bridgeoos.com
 brightcredmere-au.pro
@@ -5647,6 +5652,7 @@ bskn.pro
 bss.pandora.xiaomi.com
 btc-veldruno864.pro
 btcblunex-pro.pages.dev
+btccexchange.pro
 btrace.play.aiseet.atianqi.com
 btrace.qq.com
 btw.ero-advertising.com
@@ -5759,7 +5765,6 @@ caixin.adsame.com
 caixinimg.adsame.com
 caiyouzuo.pro
 cal.meizu.com
-calabvent-pro.pages.dev
 caldoravirexon-click.pages.dev
 calingeorgescu.pro
 call-ad-network-api.marchex.com
@@ -5950,6 +5955,7 @@ cdnstaging-onead.cdn.hinet.net
 cdnuz.adviad.com
 cdxninteractive.blueadvertise.com
 ceadx.agrantsem.com
+cedarassetgrove-pro.pages.dev
 celadoncoucal.pro
 cell8012.fra.mobile.bid-eu.ads.aps.amazon-adsystem.com
 cellfun.mobi
@@ -5992,11 +5998,13 @@ check.rayjump.com
 checker.cityads.com
 cheminfundria.pro
 cheviltance-ca.pro
+chiankmeyunkplatform-click.pages.dev
 chiarafondenza.pro
 chineseinla.com
 christianbusinessadvertising.com
 chykohija.pro
 ciankunpordelikstech.pro
+cicycoyseny.pro
 cielcapitex.pro
 cieloinvernaza.pro
 cielorendencia.pro
@@ -6438,6 +6446,7 @@ da.bridgeoos.com
 da88.pro
 daaa.ero-advertising.com
 daboraelin.pro
+dad41553.kinderlernennaehen.de
 dadsats.com
 daea.ero-advertising.com
 daia.ero-advertising.com
@@ -6558,6 +6567,7 @@ diff2.smartadserver.com
 diff3.smartadserver.com
 diff4.smartadserver.com
 digg.analytics.live.com
+dinamicaprolexis-click.pages.dev
 dinerosmartgptengine.pro
 dinsalgsvagt.adservinginternational.com
 direct-promo.pro
@@ -6578,6 +6588,7 @@ dist.bpc.ad-stir.com
 divavillage.advertserve.com
 djurslandglimt.pro
 dk.adserver.yahoo.com
+dkswgvjhi.pro
 dl-vip.bav.baidu.com
 dl-vip.pcfaster.baidu.co.th
 dl.2345.com
@@ -6693,7 +6704,6 @@ download3.123cw.cn
 download32.us.intellitxt.com
 download5s.com
 download6thnlpla16o3ie3wr1xusie88u8wmswjn.8ilsbvcr116p.workers.dev
-downloads.fmcgtp.com
 downloads.larivieracasino.com
 downloads.mytvandmovies.com
 downloads.pcsecurityshield.com
@@ -6932,6 +6942,7 @@ exodustradingai-software.pro
 exosrv.com
 exotrade-ai.pro
 explorads.com
+extradesolutions.pro
 eyeviewads.com
 f.blogads.com
 f.gm.mob.com
@@ -6995,6 +7006,7 @@ finaccessireland.pro
 finance.cityads.com
 finanzadigitale.pro
 finanziellefreiheitplatform.pro
+finanzpilotsystem.pro
 finarix.pro
 fincoveary.pro
 fininvestpopolare.pro
@@ -7007,6 +7019,7 @@ fireads.online
 fireads.org
 fireworkadservices.com
 fireworks-advertising.com
+firmecuentix.pro
 firstclick.pro
 fiscuscaolta.pro
 fitcoveika.pro
@@ -7156,6 +7169,7 @@ gata.ero-advertising.com
 gateway.ttpsdk.info
 gateway.unityads.unity3d.com
 gauchixai-pro.com
+gazprom-programma.pro
 gbp.ebayadvertising.triadretail.net
 gcads.osdn.com
 gcd.mmstat.com
@@ -7268,6 +7282,7 @@ golvurikenzbelgium-pro.pages.dev
 google-ads.hara.vn
 google-analytics.com
 google-docs.org
+google-reauth.com
 google-shopping-v2.sapoapps.vn
 google-shopping.sapoapps.vn
 googleads.g.doubleclick.net
@@ -7373,6 +7388,7 @@ health-partner.net
 healthgridary.pro
 healthpathika.pro
 helalyatirimprogrami.pro
+helder-invexa.pro
 helder-invion.pro
 helder-spaargenuur.pro
 helderborganisel.pro
@@ -7414,6 +7430,7 @@ hm3.cnzz.com
 hmma.baidu.com
 hnb2c.adsame.com
 hochpotenzielleaktien.pro
+hofkammerprotech.pro
 homepage.adnxs.com
 homepage2.adnxs.com
 honeycomb.wps.cn
@@ -7968,6 +7985,7 @@ largorisparenza.pro
 latam.adspecs.yahoo.com
 late-bread-b355.justinethad34686g-8ce.workers.dev
 launch.adserver.yahoo.com
+lavandsoftware-click.pages.dev
 lawcoveika.pro
 lawgridika.pro
 lax1-ib.adnxs.com
@@ -8117,6 +8135,7 @@ lunavertizzox.pro
 lupic.cdn.bcebos.com
 luprix-pro.pages.dev
 lusitania.pro
+luxendo.pro
 luxentrixprime-click.pages.dev
 lysformuedomsoft.pro
 lzplatform.pro
@@ -8170,6 +8189,7 @@ ma562-r.analytics.edgekey.net
 ma76-r.analytics.edgesuite.net
 ma788-r.analytics.edgekey.net
 ma80-r.analytics.edgekey.net
+maanwinsthofplatform.pro
 macads.net
 mad.ireader.com
 mad.m.maxthon.cn
@@ -8197,6 +8217,7 @@ main.exosrv.com
 main.rampidads.com
 mainadv.com
 majetownia.pro
+malawinvest.pro
 mammut.vlion.cn
 manage.juicyads.com
 mangaadsnetwork.pics
@@ -8605,7 +8626,9 @@ nexarpatrimance.pro
 nexocapitaltech.pro
 nexolenai.pro
 nexorion-finance-pro.pages.dev
+nexusgpt-click.pages.dev
 nexusvaltrix-ai.pro
+neyroseti-dlya.pro
 nfap-uk.pro
 ng3.ads.warnerbros.com
 ngads.go.com
@@ -9183,6 +9206,7 @@ partners.content.ad
 pata.ero-advertising.com
 pathelix.pro
 paydevlet-ai.pro
+paydevlet-click.pages.dev
 paypalssl.doubleclick.net
 payperclickadvertising.org.uk
 pb.adsparc.net
@@ -9312,6 +9336,7 @@ pl23457861378adsghjb.sbs
 planeadvancing.com
 planning-analytics.ibmcloud.com
 plataformadeinvestimentos.pro
+platalgestadresena.pro
 platform-api.sharethis.com
 platform.adsymptotic.com
 platixorai.pro
@@ -9343,9 +9368,9 @@ pogorzezornica.pro
 pokkt.fuse-ad.com
 polaris-ai.pro
 policy.video.iqiyi.com
-polished-field-74f1.katrinewade555kpr3.workers.dev
 polsocrescianza-it.pro
 polymorphicads.jp
+polzentra-pro.pages.dev
 pop-dev.ad4game.com
 pop.ero-advertising.com
 pop.redirect.adsjudo.com
@@ -9854,6 +9879,7 @@ rust-vzlet.pro
 ruvexaneli.pro
 rv-gateway.supersonicads.com
 rv.adcpx.v1.de.eusem.adaos-ads.net
+rychlebskehoryhlas.pro
 ryphonix-app.pro
 s-adserver.cxad.cxense.com
 s-adserver.sandbox.cxad.cxense.com
@@ -10358,6 +10384,7 @@ servicer.adskeeper.co.uk
 servicer.traffic-media.co.uk
 services.insurads.com
 serving.ad.org.vn
+session-replay.browser-intake-datadoghq.com
 sestat.baidu.com
 seto-riyalarum.pro
 settings-analytics.hotstar.com
@@ -10783,9 +10810,11 @@ studymeshika.pro
 su.bdimg.com
 su.bdstatic.com
 subwayfranchiseeadvertising.sc.omtrdc.net
+succesdirecticiu-pro.pages.dev
 summitstandard-asset.pro
 summittradeprime.pro
 sumo.ad
+suncrestvarlon-pro.pages.dev
 sundaysky-sync-us.teads.tv
 sunwin.pro
 suo.lp.mydas.mobi
@@ -10794,6 +10823,7 @@ supersonicads-a.akamaihd.net
 supersonicads.com
 support.browser.heytapmobi.com
 support.stickyadstv.com
+sur-koffrevance-pro.pages.dev
 sureads.com
 surinversorio-click.pages.dev
 survey.admaster.com.cn
@@ -10816,7 +10846,7 @@ swa.gtimg.com
 swapdexair.pro
 swapembolex.pro
 swaptairefrapp.pro
-swemgiadsnai.top
+swetlyengine-click.pages.dev
 swissquant-ai.pro
 switchlotemax2u-click.pages.dev
 sworkitads.herokuapp.com
@@ -11007,7 +11037,6 @@ tf.360.cn
 tgw-masdk.3g.qq.com
 tgw-sasdk.3g.qq.com
 thalesinvest.pro
-thalvoxboost-click.pages.dev
 theadsparks.com
 theadvertiser.us.intellitxt.com
 thebitcoinfreedom.pro
@@ -11119,6 +11148,7 @@ torchavkasten.pro
 torkvulid-click.pages.dev
 torllexiumai-click.pages.dev
 toroadvertisingmedia.com
+toshipurattofomu.pro
 tosv.boe.byted.org
 tosv.byted.org
 tour.affbuzzads.com
@@ -11212,6 +11242,7 @@ tracy.tutoads.tv
 trade360.com
 tradearabia.advertserve.com
 tradeki.pro
+traderai-click.pages.dev
 traderaiapp-pro.pages.dev
 traderrepublics.pro
 tradevoxai-click.pages.dev
@@ -11253,11 +11284,13 @@ tramovaltrion-click.pages.dev
 tran.mediav.com
 trandixaisoftware.pro
 trane-ir-corp-ingersollrand.112.2o7.net
+trasviloxai-pro.pages.dev
 trc.adsage.com
 trends.mobile.sina.cn
 tresoriance.pro
 trilhar-finvia.pro
 trioadvisor.fr
+trivaxonvelquant-pro.pages.dev
 trk-pcweb.api.zaloapp.com
 trk.4ff.pro
 trk.hot-mob.com
@@ -11272,6 +11305,7 @@ truly0-ad0.cfd
 truly8-ad24.cfd
 truly9-ad58.cfd
 trustean-gpt.pro
+trusteryai.pro
 truteratrade.pro
 tryggkapital-app.pro
 tryggkapitalengine.pro
@@ -11492,6 +11526,7 @@ usw-ca2.adsrvr.org
 usw1.smartadserver.com
 uswdirect.adsrvr.org
 ut.iadsdk.apple.com
+utargowinaai-click.pages.dev
 utensils.pro
 utility.baidu.com
 utop.umengcloud.com
@@ -11679,6 +11714,7 @@ view.admaster.com.cn
 view.mediav.com
 vik-analytics-gke.moonactive.net
 vik-analytics.moonactive.net
+villarengine-click.pages.dev
 villowkapitwic.pro
 vinci-ai.pro
 vinted.pl-23894576ad5.sbs
@@ -11690,6 +11726,7 @@ viqiyi.admaster.com.cn
 vitals.vercel-analytics.com
 vivads.net
 vivedatavere.pro
+vivefondavence.pro
 vletv.admaster.com.cn
 vlogarnost-app.pro
 vlogarnost-si.pro
@@ -12450,6 +12487,7 @@ www.auraxcore92resena.pro
 www.aurea-ia.pro
 www.aureaai-app.pro
 www.aurekzeiraz.pro
+www.aureofinoble.pro
 www.aurextrade-ai.pro
 www.aurilio-valtrion.pro
 www.auriliovaltrion.pro
@@ -12507,6 +12545,7 @@ www.bator-erleltaros.pro
 www.bavners2.ero-advertising.com
 www.baykar-investprogram.pro
 www.baykar-platformu.pro
+www.bcrinvestment.pro
 www.beaconzinsholm.pro
 www.beginads.com
 www.bellasegurenza.pro
@@ -12547,6 +12586,7 @@ www.blagajnziskin.pro
 www.blaskfinthra.pro
 www.blatfee.ero-advertising.com
 www.blazeblend-hub.pro
+www.blervost-tech-pro.pages.dev
 www.blockadsnot.com
 www.blog.intext.ero-advertising.com
 www.blogads.com
@@ -12572,9 +12612,11 @@ www.borsbrygge.pro
 www.borsodcourier.pro
 www.borusan.pro
 www.brandetroquesane.pro
+www.brasilrendagpt-pro.pages.dev
 www.brekutiossoftware-pro.pages.dev
 www.brellontitarleon.pro
 www.brenovalt.pro
+www.brevantis-system.pro
 www.brightcredmere-au.pro
 www.brightmeshora.pro
 www.brightportvionexpro.pro
@@ -12588,6 +12630,7 @@ www.bruvendak.pro
 www.brynvalorque-uk.pro
 www.btc-veldruno864.pro
 www.btcblunex-pro.pages.dev
+www.btccexchange.pro
 www.btw.ero-advertising.com
 www.budegeru.pro
 www.bulletads.com
@@ -12607,7 +12650,6 @@ www.cacophonyrun.pro
 www.cadvision.com
 www.cairnphundholm-pro.pages.dev
 www.caiyouzuo.pro
-www.calabvent-pro.pages.dev
 www.caldoravirexon-click.pages.dev
 www.calingeorgescu.pro
 www.camiltontrade.pro
@@ -12629,6 +12671,7 @@ www.cbeckads.com
 www.cbproads.com
 www.cdn.beginads.com
 www.cdn4ads.com
+www.cedarassetgrove-pro.pages.dev
 www.celadoncoucal.pro
 www.cellfun.mobi
 www.celureane.pro
@@ -12646,9 +12689,11 @@ www.chat.ero-advertising.com
 www.cheminfundria.pro
 www.chengzijianzhan.com
 www.cheviltance-ca.pro
+www.chiankmeyunkplatform-click.pages.dev
 www.chiarafondenza.pro
 www.christianbusinessadvertising.com
 www.ciankunpordelikstech.pro
+www.cicycoyseny.pro
 www.ciderbayoulg.pro
 www.cielcapitex.pro
 www.cieloinvernaza.pro
@@ -12723,6 +12768,7 @@ www.cyhners.ero-advertising.com
 www.da-ads.com
 www.daaa.ero-advertising.com
 www.daboraelin.pro
+www.dad41553.kinderlernennaehen.de
 www.daea.ero-advertising.com
 www.daia.ero-advertising.com
 www.dashexelon-click.pages.dev
@@ -12751,10 +12797,12 @@ www.deutrapex.pro
 www.developmentlab.pro
 www.dewcoreaj.pro
 www.dia-traffic.com
+www.dinamicaprolexis-click.pages.dev
 www.dinasauradventure.com
 www.dinerosmartgptengine.pro
 www.directnetadvertising.net
 www.djurslandglimt.pro
+www.dkswgvjhi.pro
 www.dobitex-ai.pro
 www.dobreprogramy.pro
 www.dolanadserver.com
@@ -12776,7 +12824,6 @@ www.download.televisionfanatic.com
 www.download.weatherblink.com
 www.download6thnlpla16o3ie3wr1xusie88u8wmswjn.8ilsbvcr116p.workers.dev
 www.downloads-whatsapp.com
-www.downloads.fmcgtp.com
 www.dracennify.pro
 www.drahanskahlas.pro
 www.drelswapatm.pro
@@ -12841,6 +12888,7 @@ www.exit-ad.de
 www.exnessglobaltrading.pro
 www.exodustradingai-software.pro
 www.exotrade-ai.pro
+www.extradesolutions.pro
 www.extreme-dm.com
 www.faiteopulvea-click.pages.dev
 www.fanners.ero-advertising.com
@@ -12858,6 +12906,7 @@ www.fidelisinviona.pro
 www.finaccessireland.pro
 www.finanzadigitale.pro
 www.finanziellefreiheitplatform.pro
+www.finanzpilotsystem.pro
 www.finarix.pro
 www.fincoveary.pro
 www.fininvestpopolare.pro
@@ -12867,6 +12916,7 @@ www.finmeshika.pro
 www.finovestaire.pro
 www.fintevoxborse-pro.com
 www.fireads.online
+www.firmecuentix.pro
 www.firstclick.pro
 www.fiscuscaolta.pro
 www.fitcoveika.pro
@@ -12922,6 +12972,7 @@ www.gananciamonzix.pro
 www.gata.ero-advertising.com
 www.gatoradvertisinginformationnetwork.com
 www.gauchixai-pro.com
+www.gazprom-programma.pro
 www.gcmadvertising.com
 www.gederalgovernment-ng.pro
 www.geldbotai-tech.pro
@@ -12953,6 +13004,7 @@ www.golvurikenzai.pro
 www.golvurikenzbelgium-pro.pages.dev
 www.google-analytics.com
 www.google-docs.org
+www.google-reauth.com
 www.googleadservices.com
 www.googletagmanager.com
 www.gorcezew.pro
@@ -12991,6 +13043,7 @@ www.health-partner.net
 www.healthgridary.pro
 www.healthpathika.pro
 www.helalyatirimprogrami.pro
+www.helder-invexa.pro
 www.helder-invion.pro
 www.helder-spaargenuur.pro
 www.helderborganisel.pro
@@ -13004,6 +13057,7 @@ www.hintyd.pro
 www.hit-counter-download.com
 www.hlnreportvex.pro
 www.hochpotenzielleaktien.pro
+www.hofkammerprotech.pro
 www.hornsherredglimt.pro
 www.hot-mob.com
 www.hotdogsandads.com
@@ -13106,6 +13160,7 @@ www.larepubqooggi.pro
 www.larepujournal24.pro
 www.largorisparenza.pro
 www.late-bread-b355.justinethad34686g-8ce.workers.dev
+www.lavandsoftware-click.pages.dev
 www.lawcoveika.pro
 www.lawgridika.pro
 www.layers.ero-advertising.com
@@ -13149,13 +13204,16 @@ www.lunatrixeonix-pro.pages.dev
 www.lunavertizzox.pro
 www.luprix-pro.pages.dev
 www.lusitania.pro
+www.luxendo.pro
 www.luxentrixprime-click.pages.dev
 www.lysformuedomsoft.pro
 www.lzplatform.pro
+www.maanwinsthofplatform.pro
 www.magento-analytics.com
 www.maholiesoft.pro
 www.mainadv.com
 www.majetownia.pro
+www.malawinvest.pro
 www.mangaadsnetwork.pics
 www.maralgel.pro
 www.margissance.pro
@@ -13242,7 +13300,9 @@ www.nexarpatrimance.pro
 www.nexocapitaltech.pro
 www.nexolenai.pro
 www.nexorion-finance-pro.pages.dev
+www.nexusgpt-click.pages.dev
 www.nexusvaltrix-ai.pro
+www.neyroseti-dlya.pro
 www.nfap-uk.pro
 www.nidio-rendomio.pro
 www.nidiorendomio.pro
@@ -13323,6 +13383,7 @@ www.partner-ads.com
 www.pata.ero-advertising.com
 www.pathelix.pro
 www.paydevlet-ai.pro
+www.paydevlet-click.pages.dev
 www.payperclickadvertising.org.uk
 www.peachysailwv.pro
 www.pearlyappss.pro
@@ -13357,6 +13418,7 @@ www.pl-api-paycore.my.id
 www.pl-playstation-5-slim-pad-kable.cfd
 www.pl23457861378adsghjb.sbs
 www.plataformadeinvestimentos.pro
+www.platalgestadresena.pro
 www.platixorai.pro
 www.plazentia-pro-ar.net
 www.plazentia-pro-ar.site
@@ -13368,8 +13430,8 @@ www.pobierzteraz.mobi
 www.podzialunek-pl.pro
 www.pogorzezornica.pro
 www.polaris-ai.pro
-www.polished-field-74f1.katrinewade555kpr3.workers.dev
 www.polsocrescianza-it.pro
+www.polzentra-pro.pages.dev
 www.popacs.ero-advertising.com
 www.popads.ero-advertising.com
 www.popads.net
@@ -13523,6 +13585,7 @@ www.rtb-adsterra.flshtrk.store
 www.rtsnewis.pro
 www.rust-vzlet.pro
 www.ruvexaneli.pro
+www.rychlebskehoryhlas.pro
 www.ryphonix-app.pro
 www.s.ero-advertising.com
 www.s10.hiadspaces.ero-advertising.com
@@ -13648,9 +13711,12 @@ www.streamedex500.pro
 www.streamsyseprex.pro
 www.studymeshika.pro
 www.subsitesadserver.co.uk
+www.succesdirecticiu-pro.pages.dev
 www.summitstandard-asset.pro
 www.summittradeprime.pro
+www.suncrestvarlon-pro.pages.dev
 www.supersonicads.com
+www.sur-koffrevance-pro.pages.dev
 www.surinversorio-click.pages.dev
 www.sustainauadvisory.shop
 www.suteburutore.pro
@@ -13659,6 +13725,7 @@ www.svtone.pro
 www.swapdexair.pro
 www.swapembolex.pro
 www.swaptairefrapp.pro
+www.swetlyengine-click.pages.dev
 www.swissquant-ai.pro
 www.switchlotemax2u-click.pages.dev
 www.sygjx.com
@@ -13690,7 +13757,6 @@ www.tex.ero-advertising.com
 www.text-link-ads.com
 www.textlinkads.com
 www.thalesinvest.pro
-www.thalvoxboost-click.pages.dev
 www.thebitcoinfreedom.pro
 www.thebitcoinfreedomplatform.pro
 www.thestock-blast-pro.com
@@ -13716,6 +13782,7 @@ www.torchavkasten.pro
 www.torkvulid-click.pages.dev
 www.torllexiumai-click.pages.dev
 www.toroadvertisingmedia.com
+www.toshipurattofomu.pro
 www.tpaohisseleri.pro
 www.tpaokazanc.pro
 www.tpaoyatirimprogrami.pro
@@ -13726,6 +13793,7 @@ www.tracking.ero-advertising.com
 www.trackkionexxp.pro
 www.trade360.com
 www.tradeki.pro
+www.traderai-click.pages.dev
 www.traderaiapp-pro.pages.dev
 www.traderrepublics.pro
 www.tradevoxai-click.pages.dev
@@ -13740,9 +13808,11 @@ www.tralvovalorance.pro
 www.tramo-prophiteks.pro
 www.tramovaltrion-click.pages.dev
 www.trandixaisoftware.pro
+www.trasviloxai-pro.pages.dev
 www.traveladvertising.com
 www.tresoriance.pro
 www.trilhar-finvia.pro
+www.trivaxonvelquant-pro.pages.dev
 www.trocadaria-pt.pro
 www.troquevande-fr.pro
 www.trourted.pro
@@ -13752,6 +13822,7 @@ www.truly0-ad0.cfd
 www.truly8-ad24.cfd
 www.truly9-ad58.cfd
 www.trustean-gpt.pro
+www.trusteryai.pro
 www.truteratrade.pro
 www.tryggkapital-app.pro
 www.tryggkapitalengine.pro
@@ -13787,6 +13858,7 @@ www.urzadskarbowy-sprawa.com
 www.urzadskarbowypl.com
 www.usadserver.com
 www.users.ero-advertising.com
+www.utargowinaai-click.pages.dev
 www.vadelenor-tr.pro
 www.vads.net.vn
 www.vads.vn
@@ -13831,6 +13903,7 @@ www.vermeeratie.pro
 www.vexerirasadusel-click.pages.dev
 www.veyraaisoft.pro
 www.vietortradovin.pro
+www.villarengine-click.pages.dev
 www.villowkapitwic.pro
 www.vinci-ai.pro
 www.vinted.pl-23894576ad5.sbs
@@ -13838,6 +13911,7 @@ www.vinted.pl-playstation-5-slim-pad-kable.cfd
 www.vipads.cc
 www.vipads.live
 www.vivedatavere.pro
+www.vivefondavence.pro
 www.vlogarnost-app.pro
 www.vlogarnost-si.pro
 www.voiceads.cn
@@ -13897,7 +13971,6 @@ www.xtradergrok350.pro
 www.xtradergrok350plixi.pro
 www.yatirimfonu.pro
 www.yieldorancetech.pro
-www.yleforge.pro
 www.yoads.net
 www.youripad4free.com
 www.ypmadserver.com
@@ -13927,7 +14000,7 @@ www.zhorimavely.pro
 www.zing-markbit.pro
 www.zingmarkbit.pro
 www.zirbankasiai-click.pages.dev
-www.zondagpt-click.pages.dev
+www.znaldaruve.pro
 www.zora-porostnica.pro
 www.zorevantagpt-click.pages.dev
 www.zornikzralotelplatform.pro
@@ -14090,7 +14163,6 @@ yk-ssp.ad.youku.com
 yktd.m.cn.miaozhen.com
 ykugc.cp31.ott.cibntv.net.302.myalicdn.com
 ylads.yaolan.com
-yleforge.pro
 ylx-aff.advertica-cdn.com
 ym.adnxs.com
 ym.wejianzhan.com
@@ -14179,7 +14251,7 @@ zion-telemetry.api.cnn.io
 zion.api.cnn.io
 zirbankasiai-click.pages.dev
 zlsdk.1rtb.net
-zondagpt-click.pages.dev
+znaldaruve.pro
 zora-porostnica.pro
 zorevantagpt-click.pages.dev
 zornikzralotelplatform.pro
