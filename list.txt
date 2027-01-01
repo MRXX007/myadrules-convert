@@ -5212,6 +5212,7 @@ assets.cntdy.mobi
 assets.deployads.com
 astat.bugly.qq.com
 astraaicapital-pro.pages.dev
+astronetech-click.pages.dev
 aswpsdkus.com
 at-adserver.alltop.com
 at.umeng.com
@@ -6509,6 +6510,7 @@ de.as.cp61.ott.cibntv.net
 de.pandora.xiaomi.com
 de1-bid.adsrvr.org
 decenterads.com
+dedikowintech-click.pages.dev
 deepyieldsteadsystem.digital
 default.cn.sz.wagbridge.ad.alibabacorp.com
 default.cn.wagbridge.ad.alibabacorp.com
@@ -7910,6 +7912,7 @@ kaldrevor-app.pro
 kapital-one.pro
 kapitalinsight.pro
 kapitaplusai.pro
+kapwecs-pro.pages.dev
 karna-dexeris.pro
 kayit-oi.pro
 kbcsystemsystem.pro
@@ -7940,6 +7943,7 @@ kofinance.pro
 kompasads.com
 konkotr4ncheeth-ai.pro
 koprzywiankahejnal.pro
+kordowasoft-pro.pages.dev
 kormos-timisio.pro
 kpstaticbj.wx.ckjr001.com
 kratos-ai.pro
@@ -9235,6 +9239,7 @@ pecul-admin.pro
 pei-ads.thesmokingjacket.com
 peilkoers-advisors.com
 peilkoersadvisors-ai.com
+peluxivopiniones.pro
 peluxivresena.pro
 pemexinvest.pro
 pemtairitoads.net
@@ -9605,6 +9610,7 @@ quantiva-pro.com
 quantivafinance-advisory.com
 quantuaitrader.pro
 quantum-ai-solution.pro
+quantum-matrix-click.pages.dev
 quantum-rise.pro
 quantumaitechnology.pro
 quantumleap-ai.pro
@@ -10129,6 +10135,7 @@ sanme2.taisantech.com
 sanniolanterna.pro
 sanniosignale.pro
 sanniovedetta.pro
+santixai-click.pages.dev
 sanzornica.pro
 sapi.ads.oppomobile.com
 sargas.iad-03.braze.com
@@ -11661,6 +11668,7 @@ veads.veinteractive.com
 veim.lrswl.com
 vela.iad-01.braze.com
 velmorino.pro
+velmyrixqorinel.pro
 velocitymarkets-app-pro.pages.dev
 velocitymarkets-app.pro
 veloraventica.pro
@@ -12037,6 +12045,7 @@ w7.gskwai.com
 w8.gskwai.com
 w9.gskwai.com
 wa.gtimg.com
+waerdisystem-click.pages.dev
 wager.dm
 wahacondrax.iad-03.braze.com
 walle.bayescom.com
@@ -12476,6 +12485,7 @@ www.ascesafundoria-pro.pages.dev
 www.ascesaluxerise.pro
 www.aselsan.pro
 www.astraaicapital-pro.pages.dev
+www.astronetech-click.pages.dev
 www.ata.ero-advertising.com
 www.atarax-500.pro
 www.atjleads.com
@@ -12785,6 +12795,7 @@ www.dawa.ero-advertising.com
 www.dbta.ero-advertising.com
 www.dcfeed.datedeskads.com
 www.dctrk.datedeskads.com
+www.dedikowintech-click.pages.dev
 www.deepyieldsteadsystem.digital
 www.denierac-rentecourt.pro
 www.denieracrentecourt.pro
@@ -13122,6 +13133,7 @@ www.kaldrevor-app.pro
 www.kapital-one.pro
 www.kapitalinsight.pro
 www.kapitaplusai.pro
+www.kapwecs-pro.pages.dev
 www.karna-dexeris.pro
 www.kayit-oi.pro
 www.kbcsystemsystem.pro
@@ -13141,6 +13153,7 @@ www.kocfinanc.pro
 www.kofinance.pro
 www.konkotr4ncheeth-ai.pro
 www.koprzywiankahejnal.pro
+www.kordowasoft-pro.pages.dev
 www.kormos-timisio.pro
 www.kratos-ai.pro
 www.krugulagrina.pro
@@ -13390,6 +13403,7 @@ www.pearlyappss.pro
 www.pecul-admin.pro
 www.peilkoers-advisors.com
 www.peilkoersadvisors-ai.com
+www.peluxivopiniones.pro
 www.peluxivresena.pro
 www.pemexinvest.pro
 www.pensabourse.pro
@@ -13511,6 +13525,7 @@ www.quantiva-pro.com
 www.quantivafinance-advisory.com
 www.quantuaitrader.pro
 www.quantum-ai-solution.pro
+www.quantum-matrix-click.pages.dev
 www.quantum-rise.pro
 www.quantumaitechnology.pro
 www.quantumleap-ai.pro
@@ -13604,6 +13619,7 @@ www.saldowka-click.pages.dev
 www.sanniolanterna.pro
 www.sanniosignale.pro
 www.sanniovedetta.pro
+www.santixai-click.pages.dev
 www.sanzornica.pro
 www.sassoguadanzo.pro
 www.saurenance.pro
@@ -13886,6 +13902,7 @@ www.vartunexiaofficial-click.pages.dev
 www.vathys-meridosaneia.pro
 www.vaultjinai-click.pages.dev
 www.velmorino.pro
+www.velmyrixqorinel.pro
 www.velocitymarkets-app-pro.pages.dev
 www.velocitymarkets-app.pro
 www.veloraventica.pro
@@ -13928,6 +13945,7 @@ www.vyarnafondina.pro
 www.vyk.admaster.com.cn
 www.vynosifytech.pro
 www.vyplatatrznikov.pro
+www.waerdisystem-click.pages.dev
 www.wager.dm
 www.wartazew.pro
 www.waymark-equitio.pro
@@ -13994,6 +14012,7 @@ www.zenithaccessnetwork.pro
 www.zenithwertstead.pro
 www.zenkarivo-pro.com
 www.zentorkraft.pro
+www.zentrixopiniones.pro
 www.zentrixresena.pro
 www.zetahaybano.pro
 www.zhorimavely.pro
@@ -14236,6 +14255,7 @@ zenithaccessnetwork.pro
 zenithwertstead.pro
 zenkarivo-pro.com
 zentorkraft.pro
+zentrixopiniones.pro
 zentrixresena.pro
 zetahaybano.pro
 zeus.ad.intl.xiaomi.com
